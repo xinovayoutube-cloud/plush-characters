@@ -47,7 +47,7 @@ This extraction preserves the **Sorbet SVG plus baked raster implementation**, n
 
 ## Provenance
 
-Source: original Sorbet HTML. The source file carries an embedded MIT notice, preserved separately in `THIRD_PARTY_NOTICES`. `asset-fingerprints.json` records SHA-256 checksums of the extracted coats.
+Source: VYQOOO’s original Sorbet prototype. Its fur renderer was adapted from [MelodicBloom’s MIT-licensed Fur Shader Playground](https://github.com/MelodicBloom/fur-shader-playground) to bake the character coats. The demos use the resulting WebP artwork rather than running that shader. See [THIRD_PARTY_NOTICES](THIRD_PARTY_NOTICES) for the upstream software notice. `asset-fingerprints.json` records SHA-256 checksums of the extracted coats.
 
 ## License and credit
 
