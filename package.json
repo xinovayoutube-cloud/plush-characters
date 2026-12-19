@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "license": "UNLICENSED",
+  "license": "MIT",
   "exports": {
     ".": "./src/index.js",
     "./purl": "./src/purl.js",
@@ -11,5 +11,6 @@
     "./nuzzle": "./src/nuzzle.js",
     "./pip": "./src/pip.js",
     "./mallow": "./src/mallow.js"
-  }
+  },
+  "author": "VYQOOO"
 }

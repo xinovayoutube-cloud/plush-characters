@@ -42,4 +42,8 @@ This extraction preserves the **Sorbet SVG plus baked raster implementation**, n
 
 ## Provenance
 
-Source: user-supplied Sorbet HTML, SHA-256 `7375d47600e34f9c4b6ded7973e78ea1e80285b49b08730b3fd9c474d95cb7e8`. The source file carries an embedded MIT notice, preserved separately in `THIRD_PARTY_NOTICES`. No licence is selected for this private package or its extracted character artwork. `asset-fingerprints.json` records SHA-256 checksums of the extracted coats.
+Source: original Sorbet HTML. The source file carries an embedded MIT notice, preserved separately in `THIRD_PARTY_NOTICES`. `asset-fingerprints.json` records SHA-256 checksums of the extracted coats.
+
+## License and credit
+
+Code: [MIT](LICENSE). Character artwork: [CC BY 4.0](ASSET-LICENSE.md), credited to **VYQOOO**. Recolor and reuse the artwork, including commercially, with attribution and a note indicating changes. Upstream notices are preserved in [THIRD_PARTY_NOTICES](THIRD_PARTY_NOTICES).
