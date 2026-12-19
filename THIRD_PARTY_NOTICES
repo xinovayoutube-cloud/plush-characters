@@ -1,4 +1,6 @@
-Upstream MIT notice reproduced from the original Sorbet source. It applies to upstream software as covered by that notice; the artwork license is documented separately in ASSET-LICENSE.md.
+Fur Shader Playground by MelodicBloom — https://github.com/MelodicBloom/fur-shader-playground
+
+VYQOOO’s original Sorbet prototype adapted this MIT-licensed fur renderer to bake the character coats. This repository ships the resulting WebP coats, not the live WebGL shader. VYQOOO is credited for the character designs; see ASSET-LICENSE.md for artwork licensing. The upstream software notice is preserved below.
 
 MIT License
 
