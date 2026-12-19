@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Plush Characters</title><link rel="stylesheet" href="./demo/demo.css">
+<main><h1>Plush Characters</h1><p>Five independent characters. Activate each to see its signature gesture.</p>
+<div class="tiles">
+<section class="tile"><h2>Purl</h2><div class="preview" id="purl"></div><a href="./demo/purl.html">Open Purl</a></section>
+<section class="tile"><h2>Sprig</h2><div class="preview" id="sprig"></div><a href="./demo/sprig.html">Open Sprig</a></section>
+<section class="tile"><h2>Nuzzle</h2><div class="preview" id="nuzzle"></div><a href="./demo/nuzzle.html">Open Nuzzle</a></section>
+<section class="tile"><h2>Pip</h2><div class="preview" id="pip"></div><a href="./demo/pip.html">Open Pip</a></section>
+<section class="tile"><h2>Mallow</h2><div class="preview" id="mallow"></div><a href="./demo/mallow.html">Open Mallow</a></section>
+</div></main>
+<script type="module">
+import Purl from './src/purl.js';import Sprig from './src/sprig.js';import Nuzzle from './src/nuzzle.js';import Pip from './src/pip.js';import Orb from './src/mallow.js';
+for(const [id,mount] of Object.entries({purl:Purl,sprig:Sprig,nuzzle:Nuzzle,pip:Pip,'mallow':Orb}))mount(document.getElementById(id));
+</script></html>

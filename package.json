@@ -1,0 +1,15 @@
+{
+  "name": "plush-characters",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "UNLICENSED",
+  "exports": {
+    ".": "./src/index.js",
+    "./purl": "./src/purl.js",
+    "./sprig": "./src/sprig.js",
+    "./nuzzle": "./src/nuzzle.js",
+    "./pip": "./src/pip.js",
+    "./mallow": "./src/mallow.js"
+  }
+}
