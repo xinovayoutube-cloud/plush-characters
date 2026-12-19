@@ -1,11 +1,11 @@
 # Plush Characters
 
-**Try all five:** [Open the interactive gallery](https://xinovayoutube-cloud.github.io/plush-characters/). Pick a character, try its signature move, and change its palette with the sliders.
+**Try all five:** [Open the interactive gallery](https://xinovayoutube-cloud.github.io/plush-characters/). [Play the live motion show](https://xinovayoutube-cloud.github.io/plush-characters/motion.html) to see the original choreography, or open a standalone demo to try a signature gesture and recolor the coat.
 
 **Made something or got a suggestion?** [Share feedback or show what you built](https://github.com/xinovayoutube-cloud/plush-characters/issues/new?template=character-feedback.md). Screenshots and links to public demos are welcome.
 
 
-Five stand-alone, interactive characters extracted from the original Sorbet source. No original wordmark, lettering, logo, navigation, intro timeline, or hero layout is included.
+Five stand-alone, interactive characters extracted from the original Sorbet source. The standalone modules do not include the original wordmark, lettering, logo, navigation, or hero layout. The live motion stage adapts the original character choreography as a separate demo without those elements.
 
 | Entry | Character | Signature action |
 |---|---|---|
