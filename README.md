@@ -47,3 +47,7 @@ Source: original Sorbet HTML. The source file carries an embedded MIT notice, pr
 ## License and credit
 
 Code: [MIT](LICENSE). Character artwork: [CC BY 4.0](ASSET-LICENSE.md), credited to **VYQOOO**. Recolor and reuse the artwork, including commercially, with attribution and a note indicating changes. Upstream notices are preserved in [THIRD_PARTY_NOTICES](THIRD_PARTY_NOTICES).
+
+## Roadmap
+
+The first public release includes five characters. VYQOOO plans to use OpenAI's Astra to create and publish a new character daily, exploring different visual styles and motions. Each new addition will aim to include a standalone demo, palette controls, and clear reuse instructions. The project will also maintain the demos, document changes, and address compatibility or accessibility issues as they come up.
