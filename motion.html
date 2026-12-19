@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+ <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+ <title>Live Motion Theater · Plush Characters</title>
+ <style>
+  *{box-sizing:border-box}body{margin:0;background:#f8f7f6;color:#241e2c;font:16px/1.45 system-ui,sans-serif}main{width:min(1080px,100%);margin:auto;padding:clamp(16px,4vw,44px)}a{color:#423067}h1{margin:.45em 0 .1em;font-size:clamp(28px,5vw,50px);letter-spacing:-.045em}p{margin:.2em 0 1em}.toolbar,.chapters{display:flex;gap:8px;flex-wrap:wrap;margin-block:12px;align-items:center}.toolbar button,.chapters a{font:inherit;border-radius:30px;min-height:44px;padding:9px 16px;border:1px solid #cfc4d8;background:#fff;color:#34284b;cursor:pointer;text-decoration:none}.toolbar button:first-child,.chapters a[aria-current]{background:#483467;color:#fff;border-color:#483467}.toolbar button:focus-visible,.chapters a:focus-visible{outline:2px solid #7860aa;outline-offset:3px}.stage-shell{background:#21202e;border-radius:22px;overflow:hidden;border:1px solid #544960}.stage-shell svg{display:block;width:100%;height:auto}.screen-reader{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+  #motion-stage text{font:12px system-ui,sans-serif;fill:#ded3e8}.fine{font-size:14px;color:#5f5267}
+  @media(max-width:599px){main{padding:14px}.stage-shell{border-radius:15px}.toolbar button,.chapters a{padding-inline:12px}}
+  @media(prefers-color-scheme:dark){body{background:#17151d;color:#f5edf8}a{color:#e0c8ff}.fine{color:#cbbbd0}.toolbar button,.chapters a{background:#2b2235;color:#f8edff;border-color:#544263}.toolbar button:first-child,.chapters a[aria-current]{background:#62448a}}
+ </style>
+</head><body><main>
+ <a href="./index.html">All characters</a>
+ <h1>Live Motion Theater</h1>
+ <p>Watch all five characters perform their original movements on one stage.</p>
+ <div class="toolbar" aria-label="Motion controls">
+  <button id="play" type="button" aria-controls="motion-stage" disabled>Play</button>
+  <button id="replay" type="button" aria-controls="motion-stage" disabled>Replay</button>
+  <span class="fine" id="duration">Completing setup</span>
+ </div>
+ <nav class="chapters" aria-label="Motion chapters">
+  <a href="#all" data-chapter="all" aria-current="true">All</a>
+  <a href="#purl" data-chapter="purl">Purl · Roll</a>
+  <a href="#sprig" data-chapter="sprig">Sprig · Swing</a>
+  <a href="#nuzzle" data-chapter="nuzzle">Nuzzle · Splash</a>
+  <a href="#pip" data-chapter="pip">Pip · Peek</a>
+  <a href="#mallow" data-chapter="mallow">Mallow · Land</a>
+ </nav>
+ <div class="stage-shell"><svg id="motion-stage" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 620" role="img" aria-labelledby="motion-title motion-desc"><title id="motion-title">Five plush characters on a motion stage</title><desc id="motion-desc">Purl rolls, Sprig swings on a thread, Nuzzle flips and drops into a glass, Pip peeks around the edge, and Mallow swings and lands.</desc></svg></div>
+ <p class="fine" id="motion-copy">The stage is animated in the browser, not a video. Use the chapter links to replay a particular move.</p>
+ <p class="screen-reader" id="motion-status" role="status" aria-live="polite"></p>
+ <noscript><p>JavaScript is required for the live motion theater.</p></noscript>
+</main><script type="module" src="./src/motion-showcase.js"></script></body></html>
